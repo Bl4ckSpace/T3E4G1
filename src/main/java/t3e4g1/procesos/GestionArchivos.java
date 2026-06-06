@@ -30,15 +30,15 @@ public class GestionArchivos {
                             default -> throw new RuntimeException("Linea enviada a errores.txt");
                         }
                     }
-
                 } catch (RuntimeException re) {
                     lineasInvalidas.add(linea);
-                    escribirPersonajesInvalidos(lineasInvalidas);
                 }
             }
         } catch (IOException ioe) {
             System.out.println("Error al leer los personajes.");
         }
+        escribirPersonajesInvalidos(lineasInvalidas);
+
         return new Personajes(personajes);
     }
 
