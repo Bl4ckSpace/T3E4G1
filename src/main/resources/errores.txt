@@ -1,0 +1,2 @@
+nombre:Rick Deckard,tipo:MAGO,vidas:6,arma:pistola,potencia:2
+nombre:David Bowman,tipo:MAGO,vidas:3,arma:pistola,potencia:9

@@ -1,0 +1,5 @@
+nombre:Paul Atreides,tipo:HEROE,vidas:3,arma:pistola,potencia:5
+nombre:Rick Deckard,tipo:MAGO,vidas:6,arma:pistola,potencia:2
+nombre:Rachael,tipo:SOLDADO,vidas:2,arma:lanza,potencia:8
+nombre:Ripley,tipo:HEROE,vidas:3,arma:pistola,potencia:6
+nombre:David Bowman,tipo:MAGO,vidas:3,arma:pistola,potencia:9
